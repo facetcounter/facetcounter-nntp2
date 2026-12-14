@@ -1,0 +1,10 @@
+sig: f4461ae2f9e7c12eca1dc1b0d7f49ccc78db38af80612620086232520b24d1db8cb55d5931a026b9e951fe1f80632e5ac5061a19792491c9ab1f618cccbd9700
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 1e44be97096a309060c512793a4e469b
+version: 1
+created: 2026-12-14T00:33:35Z
+type: text/markdown
+title: Rain is rainy
+
+Rain is rainy and happens when the sky is grey

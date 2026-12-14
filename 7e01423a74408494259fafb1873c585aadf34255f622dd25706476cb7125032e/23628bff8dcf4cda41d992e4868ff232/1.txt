@@ -1,0 +1,10 @@
+sig: c7e4ae0683b495dcbe2a424ef81b313fa2a6682f45c050d099474a17e0f9c1a97673db05aa1ad22cb9795b3d4e988c6c5fc48cadce413929c9ceb2f2f774fa07
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 23628bff8dcf4cda41d992e4868ff232
+version: 1
+created: 2026-12-14T00:41:23Z
+type: text/markdown
+title: the end is a new beginning
+
+or else

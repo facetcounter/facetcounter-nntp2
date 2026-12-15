@@ -1,0 +1,10 @@
+sig: 442e8d4ff433e6323678efe834df2755f4959574424bf47e2ba2a5f1cd373a9a22d5f7f4ff5b0aea8a7868c2eb05c6127a834a65bfb1948d13d5fdbf93c0bf0d
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 4c40b264b2cee6e4aa7ca07e614a5669
+version: 1
+created: 2026-12-15T05:15:21Z
+type: text/markdown
+title: Holy shit thanks for the pull request!!
+
+Large images now work!! hot damn!!

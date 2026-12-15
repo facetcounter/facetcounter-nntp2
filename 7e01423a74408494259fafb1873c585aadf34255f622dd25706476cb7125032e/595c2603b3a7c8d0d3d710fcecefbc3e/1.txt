@@ -1,0 +1,12 @@
+sig: 4442880a70babfb263d131babf1f22c260905243a095f20fd9a386f8e39523d5bde0e7e8c92e1472ce1e73caafdd2ce29966b2d2663dac9e48370d5ad5ca240f
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 595c2603b3a7c8d0d3d710fcecefbc3e
+version: 1
+created: 2026-12-15T05:05:28Z
+type: text/markdown
+title: hello my new friend
+
+you:
+ - want good things
+ - see things different

@@ -1,8 +1,9 @@
-sig: 5366559a6720f8b03d07b0ca9e493c084025d0528056beabd42609b42b9a4c7b820ce579058edb0590044f6a18e46ca35907e0f9ecd90de1140377fc545dc90a
+sig: 95456ea0afd6ac406ef28c96433cdcc8fedfbf7c75eb8befcdc22fb696a9132c7db5aada321a34978d8f2046f00577006a1f764a03d3ea77bc7fb95ac046c503
 nntp2: 1
 author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
 handle: facetcounter
-updated: 2026-12-14T00:27:31Z
+updated: 2026-12-15T05:24:46Z
 connection: key=d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87 type=pull location=https://github.com/Warsongultch/Elijah-nntp2.git handle=Elijah alias=Dillon
+connection: key=7ad085e7d45f8ce4225e0309b7564e3949ecaf723ef529e231ea0b6a430fea43 type=pull location=https://github.com/demetriyoung/demetri-nntp2.git handle=demetri alias=demetriyoung
 
 getting started

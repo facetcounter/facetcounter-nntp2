@@ -1,0 +1,10 @@
+sig: ac60ebdbd86bcaf5d6f343bddb2005a120c7f6c345f3f71ea2817edca763f0378eb164ee44ce2bffda916aa9bb9a5c59f2f01d20fb036d773456886b74f4920a
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 3de9d984009ed33a017933ff5a98767e
+version: 1
+created: 2026-12-22T18:41:37Z
+type: text/markdown
+ref: d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87/17c912f881b79e2c5860f1f07c1d7ce2/1
+
+You'll have to update your copy.  In the command line go to the folder you have it checked out in and type "git pull". In future the app will update itself but I added that after you installed so you'll have to do a git update once.

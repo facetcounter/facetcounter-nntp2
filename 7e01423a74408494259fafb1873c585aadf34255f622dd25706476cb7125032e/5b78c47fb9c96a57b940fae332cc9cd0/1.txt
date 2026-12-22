@@ -1,0 +1,10 @@
+sig: d189a499240c65ad363c5a72cdfe1572b3608c6536aa7e3a74dc8c9e84af0dbcdb04e973abd89115625ba31a415200425acab10244b536cc051350eef6b92b08
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 5b78c47fb9c96a57b940fae332cc9cd0
+version: 1
+created: 2026-12-22T20:31:13Z
+type: text/markdown
+title: piepoint
+
+powerpoint only for pies

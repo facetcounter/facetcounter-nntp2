@@ -1,0 +1,15 @@
+sig: ef13ba5092eae6ccad769b8d8fff1542de3191ab5cd9f573722db47f1e0991e063f1dd4f07a23fee26acf1a820aeaad856f694ef67e684f2f47ea21e54d54300
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: 3a4593466269b5726fad6e8a4dc480eb
+version: 1
+created: 2026-12-29T09:50:26Z
+type: text/markdown
+title: lightbulb
+file: 76249ab5afdaf8aec77ab573680920ea61c82d6c738aa124d4969aaeb1d621b8.png
+feed: offers
+offer: give
+
+free if you live nearby
+
+![lightbulb](files/76249ab5afdaf8aec77ab573680920ea61c82d6c738aa124d4969aaeb1d621b8.png)

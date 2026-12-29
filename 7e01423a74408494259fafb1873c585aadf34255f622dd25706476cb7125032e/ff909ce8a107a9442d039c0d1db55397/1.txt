@@ -1,0 +1,13 @@
+sig: 80a530d9414a7bbcfa4aa98eb5febcb52ca1660da86f7b64f2e4628733e4b0a9dfdef2982e01b2caeed0f5708fbadd8f6a6f30a27317c6172c3fa21e51c3010e
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: ff909ce8a107a9442d039c0d1db55397
+version: 1
+created: 2026-12-29T09:32:14Z
+type: text/markdown
+file: e5aae2908eccec4f7021faac862d7ab16dcdc57d5b03b49c58a98108ed6cf5e5.jpg
+feed: photos
+
+![](files/e5aae2908eccec4f7021faac862d7ab16dcdc57d5b03b49c58a98108ed6cf5e5.jpg)
+
+lora mesh where I am

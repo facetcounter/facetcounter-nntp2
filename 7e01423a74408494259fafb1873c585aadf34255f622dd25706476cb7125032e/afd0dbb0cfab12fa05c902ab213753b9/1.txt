@@ -1,0 +1,13 @@
+sig: 1fa0bd5caceef4891f863fc7a8c24c0d4a0ea5542731a01752afe4e261bb2b1e2071ecb0cbd783cec91dc46728e1151fdf10c38f20c0343eff300b768d1c8c04
+nntp2: 1
+author: 7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e
+id: afd0dbb0cfab12fa05c902ab213753b9
+version: 1
+created: 2026-12-30T20:48:01Z
+type: text/markdown
+title: nap time
+feed: events
+when: 2026-12-30T21:47:00Z
+ends: 2026-12-30T22:47:00Z
+
+bed.  time to sleep.

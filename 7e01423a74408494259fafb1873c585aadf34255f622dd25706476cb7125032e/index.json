@@ -119,6 +119,13 @@
         "d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87/2fce59187879e437ddfac189ad0e8666/1"
       ]
     },
+    "af7e6f6b4ec56d0214d613a5979abac8": {
+      "versions": {
+        "1": "d8926fe854aff8afb3d711dc6a3adcc75a4278520c47fd89c55c5213e071b81a"
+      },
+      "created": "2026-12-30T07:54:00.754Z",
+      "type": "application/x-nntp2-private"
+    },
     "b0d3c746d3b1e7e5c8ab5cc8a68841e2": {
       "versions": {
         "1": "a32a51b49afb4e943df368aa8acb62d27d6c49507a52b8aadca8112bdd6c0e9a"
